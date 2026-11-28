@@ -2,6 +2,7 @@ pub mod binder;
 pub mod btl;
 pub mod dcx;
 pub mod fmg;
+pub mod msb;
 pub mod io;
 mod oodle;
 pub mod param;

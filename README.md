@@ -58,7 +58,7 @@ Generate API documentation, including examples, with `cargo doc --open`.
 - [chrono](https://docs.rs/chrono/latest/chrono/)
 
 ## Note
-This will only ever support formats up to Armored Core VI / Elden Ring, unless a few other people will be willing to help out with this project. Right now this project is managed and maintained by only one person and I don't have the time, will or need to support later releases, like the upcoming Duskbloods.
+This will only ever support formats up to Armored Core VI / Elden Ring, unless a few other people will be willing to help out with this project. Right now this project is managed and maintained by only one person and I don't have the time, will or need to support later releases, like the upcoming Duskbloods. I will also not aim to provide support for Demon's Souls Remake (which is at least partially supported by SoulsFormatsNEXT), but that might change in the future
 
 ## TODO for next pre-release
 - [x] Optimizations in format reading / writing
